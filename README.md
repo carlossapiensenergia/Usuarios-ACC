@@ -1,3 +1,4 @@
+
 # Sapiens Energía - Registro de Autoconsumo Inteligente ⚡🌱
 
 Esta aplicación es una plataforma digital diseñada para **Sapiens Energía** que simplifica el proceso de adhesión de nuevos socios a comunidades energéticas de autoconsumo colectivo.
@@ -8,24 +9,25 @@ Esta aplicación es una plataforma digital diseñada para **Sapiens Energía** q
 - **Validación en Tiempo Real**: Los usuarios confirman los datos extraídos antes de enviarlos.
 - **Base de Datos Local**: Almacenamiento persistente en el navegador utilizando `localStorage`.
 - **Panel de Gestión (Admin)**: Visualización de registros y exportación a formato CSV.
-- **Diseño Premium**: Interfaz moderna, responsive y optimizada para dispositivos móviles (captura de fotos directa).
+- **Diseño Premium**: Interfaz moderna, responsive y optimizada para dispositivos móviles.
 
-## 🚀 Despliegue Rápido (Netlify)
+## 🚀 Despliegue en Netlify (Corregir error "Remix")
 
-1. Sube este código a tu repositorio de GitHub.
-2. Conecta el repositorio en [Netlify](https://www.netlify.com/).
-3. **IMPORTANTE**: Configura la variable de entorno:
-   - Ve a `Site Settings` > `Environment variables`.
-   - Añade `API_KEY`: Tu clave de Google Gemini API (consíguela en [Google AI Studio](https://aistudio.google.com/)).
+Si Netlify falla con el error `remix: command not found`, sigue estos pasos:
+
+1. Ve al panel de tu sitio en **Netlify**.
+2. Entra en **Site configuration** > **Build & deploy** > **Continuous Deployment**.
+3. En la sección **Build settings**, haz clic en **Edit settings**.
+4. Asegúrate de que los campos estén así:
+   - **Build command**: `npm run build` (o déjalo vacío).
+   - **Publish directory**: `.` (un punto, que significa la raíz).
+5. Ve a **Environment variables** y asegúrate de que tienes tu `API_KEY`.
+6. Pulsa en **Deploys** > **Trigger deploy** > **Clear cache and deploy site**.
 
 ## 🛠️ Desarrollo Local
 
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/tu-usuario/sapiens-registro.git
-   ```
-2. Abre el archivo `index.html` en un servidor local (puedes usar la extensión "Live Server" de VS Code).
-3. Asegúrate de tener una conexión a internet para cargar las dependencias vía ESM.sh.
+1. Clona el repositorio.
+2. Abre el archivo `index.html` con un servidor local (Live Server).
 
 ## 📄 Licencia
 
