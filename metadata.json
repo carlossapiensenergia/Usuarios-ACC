@@ -1,0 +1,7 @@
+{
+  "name": "Sapiens Energía - Registro Autoconsumo",
+  "description": "Plataforma profesional para la recopilación de datos y procesamiento de documentos para instalaciones de autoconsumo colectivo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
