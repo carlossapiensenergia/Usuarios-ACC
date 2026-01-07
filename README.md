@@ -1,33 +1,22 @@
-
 # Sapiens Energía - Registro de Autoconsumo Inteligente ⚡🌱
 
-Esta aplicación es una plataforma digital diseñada para **Sapiens Energía** que simplifica el proceso de adhesión de nuevos socios a comunidades energéticas de autoconsumo colectivo.
+Esta aplicación es una plataforma digital diseñada para **Sapiens Energía** que simplifica el proceso de adhesión de nuevos socios a comunidades energéticas.
 
-## ✨ Características Principales
+## 🚀 Solución al Error de Despliegue (IMPORTANTE)
 
-- **Escaneo con IA (Gemini Flash)**: Extrae automáticamente datos de facturas eléctricas y DNI.
-- **Validación en Tiempo Real**: Los usuarios confirman los datos extraídos antes de enviarlos.
-- **Base de Datos Local**: Almacenamiento persistente en el navegador utilizando `localStorage`.
-- **Panel de Gestión (Admin)**: Visualización de registros y exportación a formato CSV.
-- **Diseño Premium**: Interfaz moderna, responsive y optimizada para dispositivos móviles.
+Si Netlify sigue mostrando el error `remix: command not found`, es porque la configuración manual en su panel (UI) tiene prioridad sobre los archivos del repositorio. **Sigue estos 3 pasos exactos:**
 
-## 🚀 Despliegue en Netlify (Corregir error "Remix")
+1. **Accede a Netlify**: Ve a tu sitio > **Site configuration** > **Build & deploy** > **Continuous Deployment**.
+2. **Edita los "Build settings"**:
+   - **Build command**: Cámbialo a `npm run build`
+   - **Publish directory**: Cámbialo a `.` (solo un punto)
+3. **Limpia la Caché**: Ve a la pestaña **Deploys**, haz clic en el botón **Trigger deploy** y selecciona **Clear cache and deploy site**.
 
-Si Netlify falla con el error `remix: command not found`, sigue estos pasos:
+## ✨ Características
 
-1. Ve al panel de tu sitio en **Netlify**.
-2. Entra en **Site configuration** > **Build & deploy** > **Continuous Deployment**.
-3. En la sección **Build settings**, haz clic en **Edit settings**.
-4. Asegúrate de que los campos estén así:
-   - **Build command**: `npm run build` (o déjalo vacío).
-   - **Publish directory**: `.` (un punto, que significa la raíz).
-5. Ve a **Environment variables** y asegúrate de que tienes tu `API_KEY`.
-6. Pulsa en **Deploys** > **Trigger deploy** > **Clear cache and deploy site**.
-
-## 🛠️ Desarrollo Local
-
-1. Clona el repositorio.
-2. Abre el archivo `index.html` con un servidor local (Live Server).
+- **Escaneo con IA (Gemini Flash)**: Extracción automática de facturas y DNI.
+- **Privacidad**: Procesamiento local y almacenamiento seguro.
+- **Gestión**: Panel administrativo para exportación de datos en CSV.
 
 ## 📄 Licencia
 
